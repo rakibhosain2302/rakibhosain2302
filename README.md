@@ -89,9 +89,7 @@ Git, GitHub, Linux, Postman, Figma, Vercel
 | **[Ziker App](https://github.com/rakibhosain2302/Ziker-App)** | Tasbih and zikr counter with daily progress tracking · [Live demo](https://ziker-app.netlify.app/) | React, Bootstrap |
 | **[Portfolio](https://github.com/rakibhosain2302/Portfolio)** | My personal website · [Live site](https://rakibhosain.vercel.app) | Next.js, React |
 
-<details>
-<summary><b>Professional work</b></summary>
-<br/>
+## Professional work
 
 | Project | My contribution |
 |:--|:--|
@@ -99,8 +97,6 @@ Git, GitHub, Linux, Postman, Figma, Vercel
 | **Travel Agency ERP** | Accounts and HRM modules |
 | **Garments ERP** | Accounts, HRM, Inventory and Merchandising modules |
 | **Picofast Courier**, a courier and logistics platform | Database design, backend development and Git-based deployment to cPanel |
-
-</details>
 
 ## GitHub activity
 
