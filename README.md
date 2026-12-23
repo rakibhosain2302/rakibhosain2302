@@ -28,10 +28,10 @@ I build business web applications: ERP modules, accounting and HR systems, marke
 <table width="100%">
 <tr>
 <th align="left" width="50%">Tech stack</th>
-<th align="left" width="50%">Experience and education</th>
+<th align="left" width="50%">Experience</th>
 </tr>
 <tr>
-<td valign="top">
+<td valign="top" width="50%" rowspan="3">
 <b>Backend</b><br/>
 <img src="https://skillicons.dev/icons?i=php,laravel" height="30" alt="PHP, Laravel" />
 <br/><br/>
@@ -44,20 +44,26 @@ I build business web applications: ERP modules, accounting and HR systems, marke
 <b>Tools</b><br/>
 <img src="https://skillicons.dev/icons?i=git,github,linux,postman,figma,vercel" height="30" alt="Git, GitHub, Linux, Postman, Figma, Vercel" />
 </td>
-<td valign="top">
+<td valign="top" width="50%">
 <b>Software Developer</b><br/>
 Notore IT Ltd.<br/>
-<sub>Jul 2026 – Present</sub>
+<i>Jul 2026 – Present</i>
 <br/><br/>
 <b>Laravel Developer</b><br/>
 Isotope IT Ltd.<br/>
-<sub>May 2025 – Jun 2026</sub>
-<br/><br/>
+<i>May 2025 – Jun 2026</i>
+</td>
+</tr>
+<tr>
+<th align="left" width="50%">Education</th>
+</tr>
+<tr>
+<td valign="top" width="50%">
 <b>BSc in Computer Science and Engineering</b><br/>
 Northern University Bangladesh<br/>
-<sub>2025 – Present</sub>
+<i>2025 – Present</i>
 <br/><br/>
-<b>Diploma in Computer Science and Technology</b><br/>
+<b>Diploma in Engineering, Computer Science and Technology</b><br/>
 Chattogram Polytechnic Institute
 </td>
 </tr>
