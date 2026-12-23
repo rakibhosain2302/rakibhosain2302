@@ -27,28 +27,17 @@ I build business web applications: ERP modules, accounting and HR systems, marke
 
 <table width="100%">
 <tr>
-<th align="left" width="50%">Tech stack</th>
-<th align="left" width="50%">Experience</th>
+<th align="left">Area</th>
+<th align="left">Technologies</th>
+<th align="left">Experience and education</th>
 </tr>
 <tr>
-<td valign="top" width="50%" rowspan="3">
-<b>Backend</b><br/>
+<td><b>Backend</b></td>
+<td>
 <img src="https://skillicons.dev/icons?i=php,laravel" height="30" alt="PHP, Laravel" /><br/>
 PHP, Laravel, REST APIs
-<br/><br/>
-<b>Frontend</b><br/>
-<img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,tailwind,bootstrap,jquery" height="30" alt="JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery" /><br/>
-JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery
-<br/><br/>
-<b>Data</b><br/>
-<img src="https://skillicons.dev/icons?i=mysql,redis" height="30" alt="MySQL, Redis" /><br/>
-MySQL, Redis
-<br/><br/>
-<b>Tools</b><br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,postman,figma,vercel" height="30" alt="Git, GitHub, Linux, Postman, Figma, Vercel" /><br/>
-Git, GitHub, Linux, Postman, Figma, Vercel
 </td>
-<td valign="top" width="50%">
+<td rowspan="2">
 <b>Software Developer</b><br/>
 Notore IT Ltd.<br/>
 <i>Jul 2026 – Present</i>
@@ -59,16 +48,32 @@ Isotope IT Ltd.<br/>
 </td>
 </tr>
 <tr>
-<th align="left" width="50%">Education</th>
+<td><b>Frontend</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,tailwind,bootstrap,jquery" height="30" alt="JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery" /><br/>
+JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery
+</td>
 </tr>
 <tr>
-<td valign="top" width="50%">
+<td><b>Data</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mysql,redis" height="30" alt="MySQL, Redis" /><br/>
+MySQL, Redis
+</td>
+<td rowspan="2">
 <b>BSc in Computer Science and Engineering</b><br/>
 Northern University Bangladesh<br/>
 <i>2025 – Present</i>
 <br/><br/>
 <b>Diploma in Engineering, Computer Science and Technology</b><br/>
 Chattogram Polytechnic Institute
+</td>
+</tr>
+<tr>
+<td><b>Tools</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,figma,vercel" height="30" alt="Git, GitHub, Linux, Postman, Figma, Vercel" /><br/>
+Git, GitHub, Linux, Postman, Figma, Vercel
 </td>
 </tr>
 </table>
