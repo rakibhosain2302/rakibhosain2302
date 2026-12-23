@@ -33,16 +33,20 @@ I build business web applications: ERP modules, accounting and HR systems, marke
 <tr>
 <td valign="top" width="50%" rowspan="3">
 <b>Backend</b><br/>
-<img src="https://skillicons.dev/icons?i=php,laravel" height="30" alt="PHP, Laravel" />
+<img src="https://skillicons.dev/icons?i=php,laravel" height="30" alt="PHP, Laravel" /><br/>
+PHP, Laravel, REST APIs
 <br/><br/>
 <b>Frontend</b><br/>
-<img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,tailwind,bootstrap,jquery" height="30" alt="JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery" />
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,tailwind,bootstrap,jquery" height="30" alt="JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery" /><br/>
+JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery
 <br/><br/>
 <b>Data</b><br/>
-<img src="https://skillicons.dev/icons?i=mysql,redis" height="30" alt="MySQL, Redis" />
+<img src="https://skillicons.dev/icons?i=mysql,redis" height="30" alt="MySQL, Redis" /><br/>
+MySQL, Redis
 <br/><br/>
 <b>Tools</b><br/>
-<img src="https://skillicons.dev/icons?i=git,github,linux,postman,figma,vercel" height="30" alt="Git, GitHub, Linux, Postman, Figma, Vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,figma,vercel" height="30" alt="Git, GitHub, Linux, Postman, Figma, Vercel" /><br/>
+Git, GitHub, Linux, Postman, Figma, Vercel
 </td>
 <td valign="top" width="50%">
 <b>Software Developer</b><br/>
