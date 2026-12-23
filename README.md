@@ -1,92 +1,89 @@
-![logo](./hero.png)
+<div align="center">
 
-### Hello there!👋
+<img src="./hero.jpg" width="100%" alt="Rakib Hosain at his desk, working on a web dashboard" />
 
-<h1>I'm Rakib Hosain</h1>
+# Rakib Hosain
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=FFFFFF&vCenter=true&width=650&height=40&lines=Full+Stack+Developer;PHP+%7C+Laravel;React.js+%7C+JavaScript;MySQL+%7C+RESTful+API;Always+Learning+New+Technologies)
+**Full Stack Software Developer · Laravel · PHP · React.js · Next.js**
 
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="40"> **About Me:**
+Dhaka, Bangladesh
 
-I'm a passionate **Full Stack Developer** with expertise in **PHP, Laravel, React.js, JavaScript, MySQL, and REST APIs**, dedicated to building scalable, secure, and user-friendly web applications that deliver real business value.
-
-I enjoy working across the entire development lifecycle—from creating responsive and interactive user interfaces with **React.js** to developing robust backend systems using **Laravel** and **PHP**. I believe in writing clean, maintainable, and efficient code while following industry best practices.
-
-With experience in **Git/GitHub**, API integration, and modern development workflows, I continuously explore emerging technologies and AI-powered development tools to build innovative, high-performance digital solutions and exceptional user experiences.
-
-</br>
-<img align="right" alt="coding" width="500" src="https://miro.medium.com/v2/resize:fit:2000/1*-ntL3Dsvc-dJ5cLGRtSuEw.gif" />
-</br>
-<h3 align="left">Connect with me:</h3>
-📫 Email : rakibhosain.webdev@gmail.com
-</br>
-</br>
-<!-- <img src="https://komarev.com/ghpvc/?username=rakibhosain2302&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile Views" /> -->
-<!-- </br> -->
-<!-- </br> -->
-<p align="left">
-<a href="www.linkedin.com/in/dev-rakib-hosain" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rakibhosain2302" height="30" width="40" /></a>
-<a href="https://www.facebook.com/rakibhosain220/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="rakibhosain220" height="30" width="40" /></a>
-<!-- <a href="https://instagram.com/username" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="username" height="30" width="40" /></a> -->
-</p>
-</br>
-<div width="100%">
-
-## Things I work with:
-
-<p>
-  <img alt="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img alt="Bootstrap" src="https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img alt="jQuery" src="https://img.shields.io/badge/-jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" />
-  <img alt="React" src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img alt="PHP" src="https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img alt="Laravel" src="https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img alt="REST API" src="https://img.shields.io/badge/REST%20API-02569B?style=flat-square&logo=postman&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img alt="GitHub" src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white" />   
-  <img alt="JWT" src="https://img.shields.io/badge/-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
-  <img alt="Postman" src="https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-  <img alt="Figma" src="https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
-  <img alt="vercel" src="https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://rakibhosain.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dev-rakib-hosain)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rakibhosain.webdev@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/rakibhosain220/)
 
 </div>
-</br>
-</br>
 
-<div align="center" width="100%">
+## About me
 
-<img width="100%" src="https://readme-activity-graph.vercel.app/graph?username=rakibhosain2302&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+I build business web applications: ERP modules, accounting and HR systems, marketplaces and the REST APIs behind them. Most of my work is in **Laravel and MySQL** on the backend, with **React.js and Next.js** on the frontend.
 
+- 💼 Software Developer at **Notore IT Ltd.**
+- 🎓 Studying for a BSc in Computer Science and Engineering at Northern University Bangladesh
+- 📫 Reach me at **rakibhosain.webdev@gmail.com**
+
+## Tech stack
+
+| Area | Technologies |
+|:--|:--|
+| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel" height="40" alt="PHP, Laravel" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,tailwind,bootstrap,jquery" height="40" alt="JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery" /> |
+| **Data** | <img src="https://skillicons.dev/icons?i=mysql,redis" height="40" alt="MySQL, Redis" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,postman,figma,vercel" height="40" alt="Git, GitHub, Linux, Postman, Figma, Vercel" /> |
+
+## Featured projects
+
+| Project | What it does | Built with |
+|:--|:--|:--|
+| **[SCMS](https://github.com/rakibhosain2302/SCMS)** | Samiti and cooperative management: members, savings, loans, accounts, branches and reports | Laravel, MySQL |
+| **[Laravel SEO](https://github.com/rakibhosain2302/seo-package)** | Reusable Laravel package for meta tags, Open Graph, JSON-LD, sitemaps and robots.txt | PHP, Laravel |
+| **[SPOVS](https://github.com/rakibhosain2302/SPOVS)** | Smart product ordering and verification, with a REST API and a React frontend | Laravel, React |
+| **[Product System](https://github.com/rakibhosain2302/Product-System)** | Product management with automatic English to Bangla translation | Laravel, React, MySQL |
+| **[Ziker App](https://github.com/rakibhosain2302/Ziker-App)** | Tasbih and zikr counter with daily progress tracking · [Live demo](https://ziker-app.netlify.app/) | React, Bootstrap |
+| **[Portfolio](https://github.com/rakibhosain2302/Portfolio)** | My personal website · [Live site](https://rakibhosain.vercel.app) | Next.js, React |
+
+<details>
+<summary><b>Professional work</b></summary>
 <br/>
+
+| Project | My contribution |
+|:--|:--|
+| **TaxBridge**, a taxpayer and lawyer marketplace | Lawyer and taxpayer management, customer and lawyer workflows, platform commission system, PayStation payment gateway integration |
+| **Travel Agency ERP** | Accounts and HRM modules |
+| **Garments ERP** | Accounts, HRM, Inventory and Merchandising modules |
+| **Picofast Courier**, a courier and logistics platform | Database design, backend development and Git-based deployment to cPanel |
+
+</details>
+
+## Experience
+
+| Role | Company | Period |
+|:--|:--|:--|
+| Software Developer | Notore IT Ltd. | Jul 2026 – Present |
+| Laravel Developer | Isotope IT Ltd. | May 2025 – Jun 2026 |
+
+## GitHub activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app/?user=rakibhosain2302&theme=tokyonight&hide_border=true&border_radius=12" />
+  <img height="155" src="https://github-readme-streak-stats-eight.vercel.app/?user=rakibhosain2302&theme=default&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eosin-one.vercel.app/api/top-langs/?username=rakibhosain2302&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=6&hide=Hack,CSS,HTML" />
+  <img height="155" src="https://github-readme-stats-eosin-one.vercel.app/api/top-langs/?username=rakibhosain2302&layout=compact&theme=default&hide_border=true&border_radius=12&langs_count=6&hide=Hack,CSS,HTML" alt="Most used programming languages" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-activity-graph.vercel.app/graph?username=rakibhosain2302&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="100%" src="https://readme-activity-graph.vercel.app/graph?username=rakibhosain2302&theme=github-light&hide_border=true&area=true" alt="GitHub contribution graph for the last month" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rakibhosain2302/rakibhosain2302/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rakibhosain2302/rakibhosain2302/output/github-contribution-grid-snake.svg" />
-  <img alt="github-contribution-grid-snake" src="https://raw.githubusercontent.com/rakibhosain2302/rakibhosain2302/output/github-contribution-grid-snake.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/rakibhosain2302/rakibhosain2302/output/github-contribution-grid-snake.svg" alt="Snake animation moving across the GitHub contribution grid" />
 </picture>
-
-<br/>
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <img width="100%" height="200" src="https://github-readme-stats-eosin-one.vercel.app/api/top-langs/?username=rakibhosain2302&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8&hide=Hack" alt="Top Languages" />
-    </td>
-    <td valign="top" width="50%">
-      <img width="100%" height="200" src="https://github-readme-stats-eosin-one.vercel.app/api?username=rakibhosain2302&show_icons=true&locale=en&theme=tokyonight&hide_border=true&border_radius=12" alt="rakibhosain2302" />
-    </td>
-  </tr>
-</table>
-
-<img src="https://github-readme-streak-stats-eight.vercel.app/?user=rakibhosain2302&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Streak" />
-
-<br/>
-
-
-<!-- <img width="100%" src="https://raw.githubusercontent.com/rakibhosain2302/rakibhosain2302/profile-3d-contrib/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" /> -->
 
 </div>
