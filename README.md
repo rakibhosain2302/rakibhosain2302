@@ -23,14 +23,45 @@ I build business web applications: ERP modules, accounting and HR systems, marke
 - 🎓 Studying for a BSc in Computer Science and Engineering at Northern University Bangladesh
 - 📫 Reach me at **rakibhosain.webdev@gmail.com**
 
-## Tech stack
+## Tech stack and background
 
-| Area | Technologies |
-|:--|:--|
-| **Backend** | <img src="https://skillicons.dev/icons?i=php,laravel" height="40" alt="PHP, Laravel" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,tailwind,bootstrap,jquery" height="40" alt="JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery" /> |
-| **Data** | <img src="https://skillicons.dev/icons?i=mysql,redis" height="40" alt="MySQL, Redis" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,postman,figma,vercel" height="40" alt="Git, GitHub, Linux, Postman, Figma, Vercel" /> |
+<table width="100%">
+<tr>
+<th align="left" width="50%">Tech stack</th>
+<th align="left" width="50%">Experience and education</th>
+</tr>
+<tr>
+<td valign="top">
+<b>Backend</b><br/>
+<img src="https://skillicons.dev/icons?i=php,laravel" height="30" alt="PHP, Laravel" />
+<br/><br/>
+<b>Frontend</b><br/>
+<img src="https://skillicons.dev/icons?i=js,react,nextjs,html,css,tailwind,bootstrap,jquery" height="30" alt="JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Bootstrap, jQuery" />
+<br/><br/>
+<b>Data</b><br/>
+<img src="https://skillicons.dev/icons?i=mysql,redis" height="30" alt="MySQL, Redis" />
+<br/><br/>
+<b>Tools</b><br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,figma,vercel" height="30" alt="Git, GitHub, Linux, Postman, Figma, Vercel" />
+</td>
+<td valign="top">
+<b>Software Developer</b><br/>
+Notore IT Ltd.<br/>
+<sub>Jul 2026 – Present</sub>
+<br/><br/>
+<b>Laravel Developer</b><br/>
+Isotope IT Ltd.<br/>
+<sub>May 2025 – Jun 2026</sub>
+<br/><br/>
+<b>BSc in Computer Science and Engineering</b><br/>
+Northern University Bangladesh<br/>
+<sub>2025 – Present</sub>
+<br/><br/>
+<b>Diploma in Computer Science and Technology</b><br/>
+Chattogram Polytechnic Institute
+</td>
+</tr>
+</table>
 
 ## Featured projects
 
@@ -55,13 +86,6 @@ I build business web applications: ERP modules, accounting and HR systems, marke
 | **Picofast Courier**, a courier and logistics platform | Database design, backend development and Git-based deployment to cPanel |
 
 </details>
-
-## Experience
-
-| Role | Company | Period |
-|:--|:--|:--|
-| Software Developer | Notore IT Ltd. | Jul 2026 – Present |
-| Laravel Developer | Isotope IT Ltd. | May 2025 – Jun 2026 |
 
 ## GitHub activity
 
